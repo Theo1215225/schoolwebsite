@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>GoldenSun Sunflower Oil</title>
+<meta name="description" content="GoldenSun - Pure, cold-pressed sunflower oil. High quality, sustainable, and healthy cooking oil." />
+<style>
+  :root{
+    --accent:#F6B91C;
+    --dark:#1b1b1b;
+    --muted:#666;
+    --bg:#fffaf6;
+    --card:#ffffff;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#fffaf6 0%,#fff 80%);color:var(--dark);line-height:1.45}
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;max-width:1200px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+  .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#FFD24D,#F6B91C);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+  nav{display:flex;gap:18px;align-items:center}
+  nav a{color:var(--muted);text-decoration:none;font-weight:600}
+  .cta{background:var(--accent);color:#1b1b1b;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+
+  .hero{max-width:1200px;margin:14px auto 40px;padding:28px;display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+  .hero-left h1{font-size:2.2rem;margin:0 0 12px}
+  .hero-left p{color:var(--muted);margin:0 0 18px}
+  .buttons{display:flex;gap:12px}
+  .btn{padding:12px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+  .btn-primary{background:var(--dark);color:#fff}
+  .btn-outline{border:2px solid var(--dark);color:var(--dark);background:transparent}
+
+  .hero-right{background:linear-gradient(180deg,#fff 0%,#fffaf6 100%);padding:18px;border-radius:14px;box-shadow:0 8px 30px rgba(20,20,20,0.06)}
+  .product-card{display:flex;flex-direction:column;align-items:center;gap:14px}
+  .bottle{width:100%;height:320px;border-radius:18px;background:linear-gradient(180deg,#fff,#fffef7);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(246,185,28,0.12);overflow:hidden}
+  .bottle svg{max-width:90%;max-height:90%;object-fit:contain;display:block}
+  .sku{font-weight:700;color:var(--muted)}
+
+  .features{max-width:1200px;margin:6px auto 36px;padding:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .feature{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(20,20,20,0.04);text-align:center}
+  .feature h3{margin:8px 0 6px;font-size:1.05rem}
+  .feature p{color:var(--muted);margin:0;font-size:0.95rem}
+
+  .about-contact{max-width:1200px;margin:0 auto;padding:18px;display:grid;grid-template-columns:1fr 380px;gap:22px}
+  .about{background:transparent;padding:6px}
+  .about h2{margin-top:0}
+  .stats{display:flex;gap:12px;margin-top:12px}
+  .stat{background:var(--card);padding:12px;border-radius:10px;flex:1;text-align:center;box-shadow:0 6px 18px rgba(20,20,20,0.04)}
+  .contact{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 24px rgba(20,20,20,0.05)}
+  form{display:flex;flex-direction:column;gap:10px}
+  input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e9e3d6;font-size:0.95rem}
+  button[type="submit"]{background:var(--accent);border:none;padding:12px;border-radius:10px;font-weight:700;cursor:pointer}
+
+  footer{max-width:1200px;margin:36px auto 22px;padding:18px;display:flex;justify-content:space-between;align-items:center;color:var(--muted)}
+  .socials{display:flex;gap:12px}
+
+  @media (max-width:920px){
+    .hero{grid-template-columns:1fr; padding:18px}
+    .about-contact{grid-template-columns:1fr}
+    .features{grid-template-columns:repeat(2,1fr)}
+    header{padding:12px}
+  }
+  @media (max-width:560px){
+    .features{grid-template-columns:1fr}
+    .logo{width:40px;height:40px}
+    .hero-left h1{font-size:1.6rem}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#">
+    <div class="logo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="12" r="5" fill="white"/>
+        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <span style="font-weight: 700; font-size: 1.2rem; letter-spacing: -0.5px;">GoldenSun</span>
+  </a>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a class="cta" href="#">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-left">
+    <h1>Pure, Cold-Pressed Sunflower Oil</h1>
+    <p>Premium quality cooking oil harvested sustainably to keep your meals healthy, lightweight, and completely natural.</p>
+    <div class="buttons">
+      <a href="#" class="btn btn-primary">Shop Now</a>
+      <a href="#" class="btn btn-outline">Learn More</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="product-card">
+      <div class="bottle">
